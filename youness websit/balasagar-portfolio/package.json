@@ -1,0 +1,8 @@
+{
+  "name": "balasagar-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "audit": "npm audit --audit-level=high"
+  }
+}
